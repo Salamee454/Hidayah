@@ -35,7 +35,7 @@ class IslamicCalenderScreen extends StatelessWidget {
                 ),
                 const SizedBox(width: 20),
                 Text(
-                  '${provider.currentMonth!.getLongMonthName()} ${provider.currentMonth!.hYear}',
+                  '${provider.currentMonth.getLongMonthName()} ${provider.currentMonth.hYear}',
 
                   style: Theme.of(context).textTheme.bodyLarge!.copyWith(
                     fontSize: 16,
@@ -128,7 +128,7 @@ class IslamicCalenderScreen extends StatelessWidget {
                       ),
                       alignment: Alignment.center,
                       child: Text(
-                        '${date.hDay.toString()}',
+                        date.hDay.toString(),
                         style: Theme.of(context).textTheme.bodyMedium!.copyWith(
                           fontWeight: FontWeight.bold,
                           color: isToday ? Colors.white : Colors.black,

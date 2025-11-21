@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart';
 import 'package:muslim_pro_replica/screens/login_screen.dart';
 
 class WelcomeScreen extends StatefulWidget {

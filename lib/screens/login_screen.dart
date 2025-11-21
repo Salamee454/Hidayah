@@ -1,9 +1,6 @@
-import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
-import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
-import 'package:muslim_pro_replica/widgets/user_image.dart';
 import 'package:provider/provider.dart';
 import 'package:muslim_pro_replica/provider/authentication_provider.dart';
 
@@ -86,9 +83,10 @@ class _LoginScreenState extends State<LoginScreen> {
       appBar: AppBar(
         centerTitle: true,
         title: Text(
-          'Welcome!',
+          'Hidayah',
           style: Theme.of(context).textTheme.titleLarge!.copyWith(
-            color: Color.fromARGB(255, 245, 233, 221),
+            color: Colors.white,
+            fontWeight: FontWeight.bold,
           ),
         ),
         backgroundColor: Theme.of(context).colorScheme.secondary,
@@ -173,7 +171,10 @@ class _LoginScreenState extends State<LoginScreen> {
                           autocorrect: false,
                           textCapitalization: TextCapitalization.none,
                           decoration: InputDecoration(
-                            label: Text('Email Address'),
+                            label: Text(
+                              'Email Address',
+                              style: TextStyle(color: Colors.black),
+                            ),
                           ),
                           validator: (value) {
                             if (value == null ||
@@ -194,7 +195,10 @@ class _LoginScreenState extends State<LoginScreen> {
                             textCapitalization: TextCapitalization.words,
                             autocorrect: false,
                             decoration: InputDecoration(
-                              label: Text('FullName'),
+                              label: Text(
+                                'FullName',
+                                style: TextStyle(color: Colors.black),
+                              ),
                             ),
                             validator: (value) {
                               if (value == null ||
@@ -213,7 +217,12 @@ class _LoginScreenState extends State<LoginScreen> {
                           obscureText: true,
                           autocorrect: false,
                           textCapitalization: TextCapitalization.none,
-                          decoration: InputDecoration(label: Text('Password')),
+                          decoration: InputDecoration(
+                            label: Text(
+                              'Password',
+                              style: TextStyle(color: Colors.black),
+                            ),
+                          ),
                           validator: (value) {
                             if (value == null ||
                                 value.trim().length < 6 ||
@@ -232,6 +241,9 @@ class _LoginScreenState extends State<LoginScreen> {
                           CircularProgressIndicator(),
                         if (!provider.isAuthenticating)
                           ElevatedButton(
+                            style: ElevatedButton.styleFrom(
+                              backgroundColor: Colors.white,
+                            ),
                             onPressed: submit,
                             child: Text(
                               isLogin ? 'Login' : 'Sign up',

@@ -26,7 +26,7 @@ class _MainScreenState extends State<MainScreen> {
 
     return Scaffold(
       appBar: AppBar(
-        backgroundColor: Theme.of(context).colorScheme.secondary,
+        backgroundColor: Colors.white,
         centerTitle: true,
         title: Text(
           'Hidayah',
@@ -102,7 +102,6 @@ class _MainScreenState extends State<MainScreen> {
                       const SizedBox(height: 12),
                       ElevatedButton(
                         onPressed: () {},
-                        child: Text('Read'),
                         style: ElevatedButton.styleFrom(
                           backgroundColor: const Color(0xFFF6F1EB),
                           foregroundColor: Colors.black,
@@ -110,6 +109,7 @@ class _MainScreenState extends State<MainScreen> {
                             borderRadius: BorderRadius.circular(10),
                           ),
                         ),
+                        child: Text('Read'),
                       ),
                     ],
                   ),

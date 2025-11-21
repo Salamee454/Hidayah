@@ -1,16 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
-import 'package:muslim_pro_replica/hijri_date_tile.dart';
-import 'package:muslim_pro_replica/main.dart';
-import 'package:muslim_pro_replica/provider/qibla_direction.dart';
 import 'package:muslim_pro_replica/screens/accountscreen.dart';
-import 'package:muslim_pro_replica/screens/chosen_surah.dart';
-import 'package:muslim_pro_replica/screens/islamic_calender_screen.dart';
 import 'package:muslim_pro_replica/screens/prayer_time_screen.dart';
 import 'package:muslim_pro_replica/screens/quran_recitaion_screen.dart';
-import 'package:muslim_pro_replica/widgets/quickacccesstile.dart';
-import 'package:muslim_pro_replica/provider/prayer_times_provider.dart';
-import 'package:provider/provider.dart';
 import 'package:muslim_pro_replica/screens/main_screen.dart';
 
 class Tabsscreen extends StatefulWidget {

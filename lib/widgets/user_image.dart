@@ -20,9 +20,6 @@ class _UserImageState extends State<UserImage> {
       source: ImageSource.camera,
       maxWidth: 600,
     );
-    if (pickedImage == null) {
-      return;
-    }
 
     widget.onPickImage(takenimage!);
   }
