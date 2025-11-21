@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "525460717050",
+    "project_id": "hidaya-8be10",
+    "storage_bucket": "hidaya-8be10.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:525460717050:android:5fe4fadc8b05b169b1f843",
+        "android_client_info": {
+          "package_name": "com.example.muslim_pro_replica"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "525460717050-op7j395ejoclmqo48bu6a9i7ue5ebs7p.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCR3UOcPs-Pgx5wIoW4RnYHnflGyFzIxr0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "525460717050-op7j395ejoclmqo48bu6a9i7ue5ebs7p.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "525460717050-gdej6qg0o1o3s7shhmorv5i3q90q3kev.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.muslimProReplica"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
